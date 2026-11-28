@@ -22,6 +22,8 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import com.gdgoc.luminawalls.data.model.Wallpaper
+import androidx.compose.ui.unit.sp
+import com.gdgoc.luminawalls.theme.GoogleSansRounded
 
 
 
@@ -32,7 +34,21 @@ fun WallpaperTag(
 ) {
 
     // TODO: [Session 4] Tulis komponen chip label / tag menggunakan Surface & Text di bawah sini:
-
+    Surface(
+        shape = RoundedCornerShape(100),
+        color = MaterialTheme.colorScheme.surfaceContainerHigh.copy(alpha = 0.88f),
+        contentColor = MaterialTheme.colorScheme.onSurface,
+        modifier = modifier,
+    ) {
+        Text(
+            text = text,
+            style = MaterialTheme.typography.labelSmall,
+            fontFamily = GoogleSansRounded,
+            fontWeight = FontWeight.SemiBold,
+            fontSize = 11.sp,
+            modifier = Modifier.padding(horizontal = 9.dp, vertical = 4.dp),
+        )
+    }
 
 
 }

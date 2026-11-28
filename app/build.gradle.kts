@@ -67,6 +67,8 @@ dependencies {
     implementation(libs.androidx.core.splashscreen)
 
 
+    implementation(libs.coil.compose)
+
     // TODO: [Session 3] Tambahkan DataStore Preferences untuk simpan setelan tema di bawah sini:
     implementation(libs.androidx.datastore.preferences)
 
